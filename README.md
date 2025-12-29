@@ -44,3 +44,7 @@ update accordingly and compare that range to its previous equivalent week range.
 ● When users select any week or range, the dashboard should dynamically
 compare it with the previous week(s).
 
+
+<img width="1160" height="651" alt="mondaycafe" src="https://github.com/user-attachments/assets/5f55f506-88fc-41e2-95bd-416954bff5dc" />
+
+
